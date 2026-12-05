@@ -34,7 +34,7 @@ print(result.answer)
 
 ## 3. Why I Built This
 
-Enterprise PDF and scanned documents contain complex multi-column layouts, financial tables, and headers that lose structural context when flattened into raw text streams. Furthermore, documents ingested into retrieval systems are vulnerable to indirect prompt injection and document steganography—such as white text on white backgrounds or sub-pixel micro-fonts designed to hijack LLM system prompts.
+Enterprise PDF and scanned documents contain complex multi-column layouts, financial tables, and headers that lose structural context when flattened into raw text streams. Furthermore, documents ingested into retrieval systems are vulnerable to indirect prompt injection and document steganography, such as white text on white backgrounds or sub-pixel micro-fonts designed to hijack LLM system prompts.
 
 I built this project to provide a high-throughput, deterministic layout analysis pipeline that strips adversarial payloads before indexing and outputs verified 2D bounding-box coordinates for every retrieved citation.
 
