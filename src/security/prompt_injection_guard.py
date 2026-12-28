@@ -38,7 +38,10 @@ class PromptInjectionGuard:
             clean = "".join([c * 2 for c in clean])
         if len(clean) != 6:
             return (0, 0, 0)
-        return (int(clean[0:2], 16), int(clean[2:4], 16), int(clean[4:6], 16))
+        try:
+            return (int(clean[0:2], 16), int(clean[2:4], 16), int(clean[4:6], 16))
+        except ValueError:
+            return (0, 0, 0)
 
     @classmethod
     def _relative_luminance(cls, r: int, g: int, b: int) -> float:
